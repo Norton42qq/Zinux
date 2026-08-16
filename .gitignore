@@ -1,0 +1,4 @@
+zinux.img
+build/
+rust-sdk/target
+rust-sdk/tools/zxe-pack/target
